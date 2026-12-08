@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+
+# Python byecode cache
+__pycache__/
+*.pyc
+
+# Local SQLite database
+db.sqlite3
+
+# Secrets / environment variables
+.env
+
+# OS and editor junk
+.DS_Store
+.vscode/
+.idea/
